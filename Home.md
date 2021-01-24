@@ -1,5 +1,5 @@
 Directory
 ------------
-*[Features](https://github.com/Intro-to-SE-Spring-21/Group-6/wiki/Features)
+* [Features](https://github.com/Intro-to-SE-Spring-21/Group-6/wiki/Features)
 
-*[Meeting Notes](https://github.com/Intro-to-SE-Spring-21/Group-6/wiki/Meeting-Notes)
+* [Meeting Notes](https://github.com/Intro-to-SE-Spring-21/Group-6/wiki/Meeting-Notes)
