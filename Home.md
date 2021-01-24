@@ -1,1 +1,5 @@
-Welcome to the Group-6 wiki!
+Directory
+------------
+*[Features](https://github.com/Intro-to-SE-Spring-21/Group-6/wiki/Features)
+
+*[Meeting Notes](https://github.com/Intro-to-SE-Spring-21/Group-6/wiki/Meeting-Notes)
