@@ -31,11 +31,10 @@ aaa
 bbb
 
 **Sub Stories:**
-* Keep password protected.
+* 
 
 **Task Breakdown:**
-* Insert way to put in username & password.
-* Store password in an encrypted format.
+* 
 
 **Acceptance Test:**
 * 
@@ -52,11 +51,10 @@ bbb
 ccc
 
 **Sub Stories:**
-* Keep password protected.
+* 
 
 **Task Breakdown:**
-* Insert way to put in username & password.
-* Store password in an encrypted format.
+* 
 
 **Acceptance Test:**
 * 
@@ -73,11 +71,10 @@ ccc
 ddd
 
 **Sub Stories:**
-* Keep password protected.
+* 
 
 **Task Breakdown:**
-* Insert way to put in username & password.
-* Store password in an encrypted format.
+* 
 
 **Acceptance Test:**
 * 
