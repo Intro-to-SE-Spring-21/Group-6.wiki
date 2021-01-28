@@ -5,9 +5,9 @@
 ### RISK: HIGH
 ### STORY POINTS: ???
 
-Let people actually login to use our service.
+_Let people actually login to use our service._
 
-aaa
+_aaa_
 
 **Sub Stories:**
 * Keep password protected.
@@ -17,7 +17,7 @@ aaa
 * Store password in an encrypted format.
 
 **Acceptance Test:**
-* 
+* 333
 
 ***
 
@@ -28,16 +28,16 @@ aaa
 ### RISK: HIGH
 ### STORY POINTS: ???
 
-bbb
+_bbb_
 
 **Sub Stories:**
-* 
+* 111
 
 **Task Breakdown:**
-* 
+* 222
 
 **Acceptance Test:**
-* 
+* 333
 
 ***
 
@@ -48,33 +48,32 @@ bbb
 ### RISK: HIGH
 ### STORY POINTS: ???
 
-ccc
+_ccc_
 
 **Sub Stories:**
-* 
+* 111
 
 **Task Breakdown:**
-* 
+* 222
 
 **Acceptance Test:**
-* 
+* 333
 
 ***
 
 # User Story 4: 
 
-### CORE FEATURE
 ### PRIORITY: HIGH
 ### RISK: HIGH
 ### STORY POINTS: ???
 
-ddd
+_ddd_
 
 **Sub Stories:**
-* 
+* 111
 
 **Task Breakdown:**
-* 
+* 222
 
 **Acceptance Test:**
-* 
+* 333
