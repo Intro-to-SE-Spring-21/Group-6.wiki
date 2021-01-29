@@ -86,16 +86,20 @@ _As a user, I want to be able to search for other users and tweets._
 
 ***
 
-# User Story #4: 
+# User Story #4: Following and Unfollowing other Users
 
+### CORE FEATURE
 ### PRIORITY: HIGH
 ### RISK: HIGH
-### STORY POINTS: ???
+### STORY POINTS: 3
 
-_ddd_
+_As a user I want to be able to follow other users to prioritize their tweets in my feed._
 
 **Sub-Stories:**
-* 111
+* As a user I want to be able to follow another user
+* As a user I want to be able to unfollow another user
+* As a user I want to see my followed user's tweets in my feed
+* As a user I want to see who I follow
 
 **Task Breakdown:**
 * 222
