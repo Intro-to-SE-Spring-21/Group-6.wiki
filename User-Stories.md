@@ -51,7 +51,7 @@ _As a user, I would like to login to the service to access my account._
 _bbb_
 
 **Sub-Stories:**
-* 111
+* As a user I want to be able to click a button to create a tweet.
 
 **Task Breakdown:**
 * 222
