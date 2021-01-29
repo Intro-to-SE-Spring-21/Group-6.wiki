@@ -64,17 +64,19 @@ As a user, I want to be able to create and post tweets for others to view.
 
 ***
 
-# User Story #3: 
+# User Story #3: Search for Tweets
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
-### RISK: HIGH
-### STORY POINTS: ???
+### RISK: LOW
+### STORY POINTS: 3
 
-_ccc_
+_As a user, I want to be able to search for other users and tweets._
 
 **Sub-Stories:**
-* 111
+* As a user, I want to be able to open a search bar.
+* As a user, I want to be able to type words/phrases into the search bar.
+* As a user, I want to be able to see users and tweets that contain the given words/phrases.
 
 **Task Breakdown:**
 * 222
