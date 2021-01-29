@@ -48,7 +48,7 @@ _As a user, I would like to login to the service to access my account._
 ### RISK: LOW
 ### STORY POINTS: 4
 
-As a user, I want to be able to create and post tweets for others to view.
+_As a user, I want to be able to create and post tweets for others to view._
 
 **Sub-Stories:**
 * As a user, I want to be able to click a button to create a tweet.
