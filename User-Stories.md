@@ -90,7 +90,7 @@ _As a user, I want to be able to search for other users and tweets._
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
-### RISK: HIGH
+### RISK: LOW
 ### STORY POINTS: 3
 
 _As a user I want to be able to follow other users to prioritize their tweets in my feed._
