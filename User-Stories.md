@@ -41,7 +41,7 @@ _As a user, I would like to login to the service to access my account._
 
 ***
 
-# User Story #2: 
+# User Story #2: Create and Send Tweets
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
