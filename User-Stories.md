@@ -64,7 +64,7 @@ As a user, I want to be able to create and post tweets for others to view.
 
 ***
 
-# User Story #3: Search for Tweets
+# User Story #3: Search
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
