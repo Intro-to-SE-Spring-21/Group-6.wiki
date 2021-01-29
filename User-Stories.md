@@ -46,15 +46,15 @@ _As a user, I would like to login to the service to access my account._
 ### CORE FEATURE
 ### PRIORITY: HIGH
 ### RISK: LOW
-### STORY POINTS: 3
+### STORY POINTS: 4
 
-_bbb_
+As a user, I want to be able to create and post tweets for others to view.
 
 **Sub-Stories:**
 * As a user, I want to be able to click a button to create a tweet.
 * As a user, I want to be able to tweet a message or a media attachment.
 * As a user, I want to be able to post my tweets to my timeline.
-
+* As a user, I want my tweets to be viewable to others.
 **Task Breakdown:**
 * 222
 
