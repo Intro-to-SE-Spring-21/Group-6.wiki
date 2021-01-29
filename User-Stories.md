@@ -1,27 +1,47 @@
-# User Story 1: Login
+# User Story #1: Login
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
-### RISK: HIGH
-### STORY POINTS: ???
+### RISK: MODERATE
+### STORY POINTS: 5
 
-_Let people actually login to use our service._
+_As a user, I would like to login to the service to access my account._
 
-_aaa_
-
-**Sub Stories:**
-* Keep password protected.
+**Sub-Stories:**
+* As a new user, I would like to signup to the service.
+* As a user, I would like to login to the service. 
+* As a user, I would like for my confidential information to be protected.
+* As a user, I would like to access my account, and post as my account.
+* As a user, I would like to stay logged in to my current account until I logout.
 
 **Task Breakdown:**
-* Insert way to put in username & password.
-* Store password in an encrypted format.
+* Create a signup webpage.
+  * Create text fields for usernames, emails, passwords, and security questions.
+  * Store and maintain all passwords in an encrypted format.
+  * Create a webpage for the new account.
+* Create either a login webpage or a login dropdown menu.
+  * Create text fields for emails and passwords.
+  * Match encrypted inputs to the encrypted passwords in the database.
+* Correctly assign user logins to their respective accounts.
+* Maintain user logins through sessions, persistently.
+  * Assign user logins to a user's cookies.
+* Bring users back to the home page, without an account, when they logout.
 
 **Acceptance Test:**
-* 333
+* Go to the signup webpage.
+* Create a new account.
+  * Verify that the newly-created password is properly encrypted in the database.
+  * Verify that a new webpage has been created for the account.
+* Logout.
+  * Verify that the user returns to the home page, without an account.
+* Login.
+  * Verify that the user input for a password is properly encrypted.
+  * Verify that the user is assigned with the correct account.
+* Stop the browser session, return to the service, and verify that the user is still logged in.
 
 ***
 
-# User Story 2: 
+# User Story #2: 
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
@@ -30,7 +50,7 @@ _aaa_
 
 _bbb_
 
-**Sub Stories:**
+**Sub-Stories:**
 * 111
 
 **Task Breakdown:**
@@ -41,7 +61,7 @@ _bbb_
 
 ***
 
-# User Story 3: 
+# User Story #3: 
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
@@ -50,7 +70,7 @@ _bbb_
 
 _ccc_
 
-**Sub Stories:**
+**Sub-Stories:**
 * 111
 
 **Task Breakdown:**
@@ -61,7 +81,7 @@ _ccc_
 
 ***
 
-# User Story 4: 
+# User Story #4: 
 
 ### PRIORITY: HIGH
 ### RISK: HIGH
@@ -69,7 +89,7 @@ _ccc_
 
 _ddd_
 
-**Sub Stories:**
+**Sub-Stories:**
 * 111
 
 **Task Breakdown:**
