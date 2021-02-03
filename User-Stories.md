@@ -86,7 +86,29 @@ _As a user, I want to be able to search for other users and tweets._
 
 ***
 
-# User Story #4: Following and Unfollowing other Users
+# User Story #4: Liking Tweets
+
+### CORE FEATURE
+### PRIORITY: HIGH
+### RISK: LOW
+### STORY POINTS: 4
+
+_As a user I want to be able to like my tweets as well as other's tweets._
+
+**Sub-Stories:**
+* As a user I want to be able click a button to like a tweet
+* As a user I want to be able to see who liked a tweets
+* As a user I want to be able to unlike tweets I've already liked
+
+**Task Breakdown:**
+* 222
+
+**Acceptance Test:**
+* 333
+
+***
+
+# User Story #5: Following and Unfollowing other Users
 
 ### CORE FEATURE
 ### PRIORITY: HIGH
