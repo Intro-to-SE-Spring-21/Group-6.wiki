@@ -57,7 +57,10 @@ _As a user, I want to be able to create and post tweets for others to view._
 * As a user, I want my tweets to be viewable to others.
 
 **Task Breakdown:**
-* 222
+* Create a button to be able to “Tweet”.
+* Create a section for the user to write the tweet. 
+* Create a send button to save the tweet to a database.
+* Post the tweet to the users timeline.
 
 **Acceptance Test:**
 * 333
