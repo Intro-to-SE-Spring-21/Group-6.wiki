@@ -16,3 +16,54 @@
 
 ***
 
+### 2/03 Discussion Summary
+
+* Discussed the addition of features to the issue list. 
+* Discussed modifying previous issues to make them more concise.
+
+***
+
+***
+
+### 2/10 Discussion Summary
+
+* Discussed removing GitHub actions to bring in TravisCI.
+* Solidified our use of SQLite and started work on the schema.
+
+***
+
+***
+
+### 2/17 Discussion Summary
+
+* Created a class diagram for the application.
+* Discussed required items for sprint 2
+
+***
+
+***
+
+### 2/20 Discussion Summary
+
+* Decided on who was going to be assigned to what in the first round of assignments.
+
+***
+
+***
+
+### 2/24 Discussion Summary
+
+* Decided what core features to work on before sprint 2's conclusion
+* Talked about TravisCI and getting the yml added.
+
+***
+
+***
+
+### 2/26 Discussion Summary
+
+* Caden and Connor discussed sql schema and how we wanted to handle relations.
+* Darrion gave a progress update on the front-end side of things.
+* Discussed work needing to be done prior to Sunday (end of sprint 2).
+
+***
