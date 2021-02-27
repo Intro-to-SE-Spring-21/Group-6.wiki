@@ -63,7 +63,11 @@ _As a user, I want to be able to create and post tweets for others to view._
 * Post the tweet to the users timeline.
 
 **Acceptance Test:**
-* 333
+* Post a tweet
+  * Create two unique users
+  * Have one attempt to post a tweet
+  * Have the other look for it on their timeline
+
 
 ***
 
@@ -82,10 +86,20 @@ _As a user, I want to be able to search for other users and tweets._
 * As a user, I want to be able to see users and tweets that contain the given words/phrases.
 
 **Task Breakdown:**
-* 222
+* Create a search bar
+  * Create a search bar that users can input queries in on the front end.
+* Search Data
+  * Strip the data to secure against sql injections.
+  * Tokenize the data into a query format.
+  * Query the database.
+  * Return results to client.
+* Format and display returned data in the frontend.
+  
 
 **Acceptance Test:**
-* 333
+* Add data to the database.
+* Using the search feature query the data.
+* Match intended results with results.
 
 ***
 
@@ -99,15 +113,25 @@ _As a user, I want to be able to search for other users and tweets._
 _As a user I want to be able to like my tweets as well as other's tweets._
 
 **Sub-Stories:**
-* As a user I want to be able click a button to like a tweet
-* As a user I want to be able to see who liked a tweets
-* As a user I want to be able to unlike tweets I've already liked
+* As a user I want to be able click a button to like a tweet.
+* As a user I want to be able to see who liked a tweets.
+* As a user I want to be able to unlike tweets I've already liked.
 
 **Task Breakdown:**
-* 222
+* Create a like button on tweets.
+  * Button will indicate if the user has liked or not.
+  * Pressing button will toggle liked state.
+* Create a list of users who liked the tweet.
+  * Display full list to Author display smaller list on tweet.
 
 **Acceptance Test:**
-* 333
+* Have a user like/unlike a tweet.
+  * Create multiple unique users. (depending on how we shorten the liked list)
+  * Have one create a post.
+  * Have everyone like that post.
+* Liked List.
+  * Have author check if he can see all of the users who liked his tweet.
+  * Have individuals check if they can see a shortened version on the tweet.
 
 ***
 
@@ -121,13 +145,23 @@ _As a user I want to be able to like my tweets as well as other's tweets._
 _As a user I want to be able to follow other users to prioritize their tweets in my feed._
 
 **Sub-Stories:**
-* As a user I want to be able to follow another user
-* As a user I want to be able to unfollow another user
-* As a user I want to see my followed user's tweets in my feed
-* As a user I want to see who I follow
+* As a user I want to be able to follow another user.
+* As a user I want to be able to unfollow another user.
+* As a user I want to see my followed user's tweets in my feed.
+* As a user I want to see who I follow.
 
 **Task Breakdown:**
-* 222
+* Create a Button on Accounts that will follow/unfollow the account.
+  * If the user is already followed show "unfollow".
+  * If the user is not followed show "follow".
+* Display followed user's tweets more frequently then non followed user's tweets.
+* Have a notification pool that shows when a followed person posts.
 
 **Acceptance Test:**
-* 333
+* Follow/Unfollow.
+  * Create two unique users.
+  * Have each follow each other.
+  * Have one unfollow the other.
+* Notify Tweet.
+  * With the user that is not following the other post a tweet.
+  * Check if the user following the tweet poster received a notification.
