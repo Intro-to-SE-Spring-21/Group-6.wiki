@@ -67,3 +67,47 @@
 * Discussed work needing to be done prior to Sunday (end of sprint 2).
 
 ***
+***
+
+### 2/26 Discussion Summary
+
+* Caden and Connor discussed sql schema and how we wanted to handle relations.
+* Darrion gave a progress update on the front-end side of things.
+* Discussed work needing to be done prior to Sunday (end of sprint 2).
+
+***
+***
+
+### 3/01 Discussion Summary
+
+* Bryan Notified us he was dropping the class.
+* Redistributed work to compensate for the lost member.
+
+***
+***
+
+### 3/03 Discussion Summary
+
+* Listed necessary items due by sprint 4.
+* Talked about distribution of tasks.
+
+***
+***
+
+### 3/08 Discussion Summary
+
+* Discussed Core Features needed for Sprint 3.
+* Caden and Connor talked about the database schema and how following users will work.
+
+***
+***
+
+### 3/13 Discussion Summary
+
+* Darrion says he plans on dropping the project portion of the class.
+* Realign work distribution for the lost member.
+* Discuss Derek's knowledge of web development to determine where he fits best.
+***
+
+
+
