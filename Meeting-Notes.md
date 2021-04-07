@@ -108,6 +108,68 @@
 * Realign work distribution for the lost member.
 * Discuss Derek's knowledge of web development to determine where he fits best.
 ***
+***
 
+### 3/14 Discussion Summary
+
+* Caden helped Derek with some issues with git
+* Discussed test plan
+***
+***
+
+### 3/17 Discussion Summary
+
+* Talked about takeaways from first demo
+* Talked about what we can do going foward
+***
+***
+
+### 3/24 Discussion Summary
+
+* Talked about what would be best for searching and user pages
+***
+***
+
+### 3/29 Discussion Summary
+
+* Discussed Sprint Due Date
+* Talked about a longer form meeting between Caden and Derek to discuss Django Structure
+***
+***
+
+### 3/30 Discussion Summary
+
+* Caden talked Derek through Django and some basic code structure
+* Derek talked about what he wanted to do with the styling
+* Connor laid out requirements for the following week
+***
+***
+
+### 3/31 Discussion Summary
+
+* Talked about upcoming presentation
+* Talked about sprint 2 grading
+***
+***
+
+### 4/02 Discussion Summary
+
+* Connor asked about implementation of user pages and searching
+* Caden laid out some stepping stones
+***
+***
+
+### 4/03 Discussion Summary
+
+* Derek fixes up the login pages and set a nicer background color for the site
+* Derek had some issues with merging
+***
+***
+
+### 4/04 Discussion Summary
+
+* Talked about media implementation
+* Talked about testing requirements for Sprint 4
+***
 
 
